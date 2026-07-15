@@ -1,0 +1,26 @@
+# Virtual environment
+.venv/
+venv/
+
+# Claude Code local tool config
+.claude/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Dataset — never commit raw Kaggle data (size + license/redistribution)
+data/raw/*
+!data/raw/.gitkeep
+!data/raw/README.md
+
+# Trained model artifacts — regenerable, can get large across 9 combinations
+models/*
+!models/.gitkeep
+
+# Executed notebook copies produced during verification
+executed_*.ipynb
+
+.DS_Store
